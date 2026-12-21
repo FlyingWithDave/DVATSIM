@@ -1,0 +1,38 @@
+name: Report a DVATSIM problem
+description: Tell Flying With Dave what happened in MSFS 2024 or during installation.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping test DVATSIM. Check [existing reports](https://github.com/FlyingWithDave/DVATSIM/issues) first. If someone reported the same problem, add a comment there.
+
+        **This report will be public.** Remove names, IDs, email addresses, credentials and personal file paths from screenshots and logs.
+  - type: input
+    id: version
+    attributes:
+      label: DVATSIM version
+      placeholder: "For example, Beta 5.9.0 or unknown"
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened and what did you expect?
+      description: Include any error message and whether the problem prevented you from flying.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: List the steps you remember and how often this happens.
+  - type: input
+    id: setup
+    attributes:
+      label: Simulator and flight details
+      description: Include your vPilot version, aircraft, IFR or VFR, airport or route, and approximate UTC time if relevant.
+  - type: textarea
+    id: radio
+    attributes:
+      label: Radio or ATIS details
+      description: If relevant, include the controller, active and standby frequencies before and after, or the original ATIS text.
