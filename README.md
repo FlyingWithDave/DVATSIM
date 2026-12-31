@@ -16,11 +16,11 @@ Close vPilot and download the Windows setup EXE from the release assets. Run set
 
 The beta installer is unsigned. Windows may show an unknown publisher warning. Check the SHA-256 against the release checksum. If security software reports a threat, stop and report it.
 
-## 💬 Discord Community — Coming Soon
+## 💬 DVATSIM Companion Discord
 
-We’re getting the DVATSIM Companion Discord ready for pilots. You’ll be able to meet other sim pilots, follow development updates, report bugs, suggest features and get involved in beta testing.
+Our Discord server is up and running. **Public access is coming soon.** We’ll post the invite link here when we open the server to pilots.
 
-The server is private for now. We’ll post the invite link here when it opens.
+Join us then to meet other pilots, follow development updates, report bugs, suggest features and take part in beta testing.
 
 ## Feedback and fixes
 
