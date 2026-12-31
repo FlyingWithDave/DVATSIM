@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/dvatsim-stacked.png" width="180" alt="DVATSIM" />
+</p>
+
 # DVATSIM by Flying With Dave
 
 DVATSIM brings controller frequencies, ATIS, pre-departure clearances and messages into a cockpit overlay for **Microsoft Flight Simulator 2024 on Windows**. Connect to VATSIM using **vPilot**, then use DVATSIM alongside it.
