@@ -18,9 +18,9 @@ The beta installer is unsigned. Windows may show an unknown publisher warning. C
 
 ## 💬 DVATSIM Companion Discord
 
-Our Discord server is up and running. **Public access is coming soon.** We’ll post the invite link here when we open the server to pilots.
+**[Join the official DVATSIM Companion Discord](https://discord.gg/SZEejdw3nC)**
 
-Join us then to meet other pilots, follow development updates, report bugs, suggest features and take part in beta testing.
+Meet other pilots, get installation help, report bugs, suggest features and follow development updates. Start in **#welcome** for the server rules, download links and video walkthrough.
 
 ## Feedback and fixes
 
